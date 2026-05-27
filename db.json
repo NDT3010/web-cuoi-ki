@@ -1,0 +1,289 @@
+{
+  "universities": [
+    {
+      "id": "U1",
+      "name": "Đại học Công nghệ thông tin (UIT)"
+    },
+    {
+      "id": "U2",
+      "name": "Đại học Kinh tế Quốc dân (NEU)"
+    },
+    {
+      "id": "U3",
+      "name": "Đại học Bách khoa Hà Nội (HUST)"
+    },
+    {
+      "id": "U4",
+      "name": "Đại học Ngoại thương (FTU)"
+    },
+    {
+      "id": "U5",
+      "name": "Đại học Y Hà Nội (HMU)"
+    },
+    {
+      "id": "U6",
+      "name": "Đại học Sư phạm Kỹ thuật TP.HCM (HCMUTE)"
+    },
+    {
+      "id": "U7",
+      "name": "Đại học Khoa học Tự nhiên (HCMUS)"
+    },
+    {
+      "id": "U8",
+      "name": "Đại học Quốc tế (IU)"
+    },
+    {
+      "id": "U9",
+      "name": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)"
+    },
+    {
+      "id": "U10",
+      "name": "Đại học Kiến trúc TP.HCM (UAH)"
+    }
+  ],
+  "majors": [
+    {
+      "id": "M1",
+      "universityId": "U1",
+      "name": "Khoa học máy tính"
+    },
+    {
+      "id": "M2",
+      "universityId": "U1",
+      "name": "Kỹ thuật phần mềm"
+    },
+    {
+      "id": "M3",
+      "universityId": "U1",
+      "name": "An toàn thông tin"
+    },
+    {
+      "id": "M4",
+      "universityId": "U2",
+      "name": "Quản trị kinh doanh"
+    },
+    {
+      "id": "M5",
+      "universityId": "U2",
+      "name": "Kế toán"
+    },
+    {
+      "id": "M6",
+      "universityId": "U2",
+      "name": "Kinh tế quốc tế"
+    },
+    {
+      "id": "M7",
+      "universityId": "U3",
+      "name": "Kỹ thuật Điều khiển - Tự động hóa"
+    },
+    {
+      "id": "M8",
+      "universityId": "U3",
+      "name": "Kỹ thuật Cơ điện tử"
+    },
+    {
+      "id": "M9",
+      "universityId": "U3",
+      "name": "Công nghệ thông tin"
+    },
+    {
+      "id": "M10",
+      "universityId": "U4",
+      "name": "Kinh tế đối ngoại"
+    },
+    {
+      "id": "M11",
+      "universityId": "U4",
+      "name": "Thương mại quốc tế"
+    },
+    {
+      "id": "M12",
+      "universityId": "U4",
+      "name": "Ngôn ngữ Anh"
+    },
+    {
+      "id": "M13",
+      "universityId": "U5",
+      "name": "Y khoa"
+    },
+    {
+      "id": "M14",
+      "universityId": "U5",
+      "name": "Răng - Hàm - Mặt"
+    },
+    {
+      "id": "M15",
+      "universityId": "U5",
+      "name": "Điều dưỡng"
+    },
+    {
+      "id": "M16",
+      "universityId": "U6",
+      "name": "Công nghệ Kỹ thuật Ô tô"
+    },
+    {
+      "id": "M17",
+      "universityId": "U6",
+      "name": "Công nghệ Chế tạo máy"
+    },
+    {
+      "id": "M18",
+      "universityId": "U6",
+      "name": "Robot và Trí tuệ nhân tạo"
+    },
+    {
+      "id": "M19",
+      "universityId": "U7",
+      "name": "Công nghệ Sinh học"
+    },
+    {
+      "id": "M20",
+      "universityId": "U7",
+      "name": "Hóa học"
+    },
+    {
+      "id": "M21",
+      "universityId": "U7",
+      "name": "Khoa học Dữ liệu"
+    },
+    {
+      "id": "M22",
+      "universityId": "U8",
+      "name": "Logistics và Quản lý chuỗi cung ứng"
+    },
+    {
+      "id": "M23",
+      "universityId": "U8",
+      "name": "Kỹ thuật Hệ thống Công nghiệp"
+    },
+    {
+      "id": "M24",
+      "universityId": "U8",
+      "name": "Quản trị Kinh doanh"
+    },
+    {
+      "id": "M25",
+      "universityId": "U9",
+      "name": "Công nghệ Đa phương tiện"
+    },
+    {
+      "id": "M26",
+      "universityId": "U9",
+      "name": "Kỹ thuật Điện tử - Viễn thông"
+    },
+    {
+      "id": "M27",
+      "universityId": "U9",
+      "name": "An toàn thông tin"
+    },
+    {
+      "id": "M28",
+      "universityId": "U10",
+      "name": "Kiến trúc"
+    },
+    {
+      "id": "M29",
+      "universityId": "U10",
+      "name": "Thiết kế Đồ họa"
+    },
+    {
+      "id": "M30",
+      "universityId": "U10",
+      "name": "Quy hoạch vùng và đô thị"
+    }
+  ],
+  "applications": [
+    {
+      "id": "1",
+      "studentName": "Nguyễn Văn A",
+      "email": "nguyenvana@gmail.com",
+      "phone": "0901234567",
+      "universityId": "U1",
+      "university": "Đại học Công nghệ thông tin (UIT)",
+      "majorId": "M1",
+      "major": "Khoa học máy tính",
+      "combination": "A00",
+      "priority": "none",
+      "score": 27.5,
+      "status": "pending",
+      "submittedDate": "20/5/2026"
+    },
+    {
+      "id": "2",
+      "studentName": "Nguyễn Danh Thắng",
+      "email": "ndthang30102006@gmail.com",
+      "phone": "0325301006",
+      "universityId": "U4",
+      "university": "Đại học Ngoại thương (FTU)",
+      "majorId": "M11",
+      "major": "Thương mại quốc tế",
+      "combination": "A01",
+      "priority": "kv2nt",
+      "score": 29,
+      "status": "pending",
+      "submittedDate": "27/5/2026"
+    },
+    {
+      "id": "3",
+      "studentName": "Nguyễn Danh Thắng",
+      "email": "ndthang30102006@gmail.com",
+      "phone": "0325301006",
+      "universityId": "U2",
+      "university": "Đại học Kinh tế Quốc dân (NEU)",
+      "majorId": "M4",
+      "major": "Quản trị kinh doanh",
+      "combination": "A00",
+      "priority": "none",
+      "score": 29,
+      "status": "approved",
+      "submittedDate": "27/5/2026"
+    },
+    {
+      "id": "4",
+      "studentName": "Trần Thị B",
+      "email": "tranthib@gmail.com",
+      "phone": "0912345678",
+      "universityId": "U3",
+      "university": "Đại học Bách khoa Hà Nội (HUST)",
+      "majorId": "M9",
+      "major": "Công nghệ thông tin",
+      "combination": "A00",
+      "priority": "kv1",
+      "score": 28.5,
+      "status": "pending",
+      "submittedDate": "25/5/2026"
+    },
+    {
+      "id": "5",
+      "studentName": "Lê Văn C",
+      "email": "levanc@gmail.com",
+      "phone": "0987654321",
+      "universityId": "U5",
+      "university": "Đại học Y Hà Nội (HMU)",
+      "majorId": "M13",
+      "major": "Y khoa",
+      "combination": "B00",
+      "priority": "none",
+      "score": 29.2,
+      "status": "rejected",
+      "submittedDate": "22/5/2026"
+    },
+    {
+      "id": "6",
+      "studentName": "Phạm Thị D",
+      "email": "phamthid@gmail.com",
+      "phone": "0933445566",
+      "universityId": "U7",
+      "university": "Đại học Khoa học Tự nhiên (HCMUS)",
+      "majorId": "M19",
+      "major": "Công nghệ Sinh học",
+      "combination": "B00",
+      "priority": "kv2",
+      "score": 26.0,
+      "status": "approved",
+      "submittedDate": "26/5/2026"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
